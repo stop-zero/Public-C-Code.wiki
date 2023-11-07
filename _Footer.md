@@ -1,4 +1,4 @@
-# Public C Code 분석 과제 
+# <a href = "https://github.com/stop-zero/Public-C-Code/wiki">Public C Code 분석 과제 </a>
 
 *  과목명 : 운영체제[002]
 *  학번 : 20200318
